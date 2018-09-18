@@ -99,8 +99,8 @@ ____
 
 After running the above command script, and using the settings indicated, the docker host directories, mapped as shown in the above tables, will be configured as follows:
 
- - the executable scripts have been copied to **~/bin**;  
- - the associated **alpine-nginx-client-"version"** executable script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names.  
+ - the execution scripts have been copied to **~/bin**;  
+ - the associated **alpine-nginx-client-"version"** execution script (shown below) will be found in **~/.local/bin**, and _should_ be customized with proper local volume names.  
 
 ____  
 
