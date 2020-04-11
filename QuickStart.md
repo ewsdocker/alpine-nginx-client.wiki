@@ -10,16 +10,16 @@ The following scripts will download the selected **ewsdocker/alpine-nginx-client
 
 The <i>default</i> values will install all directories and contents in the <b>docker host</b> user's home directory.  
 
-**ewsdocker/alpine-nginx-client:3.8.0**
+**ewsdocker/alpine-nginx-client:3.10.0**
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/alpine-nginx-client-3.8.0:/root \
-               --name=alpine-nginx-client-3.8.0 \
-           ewsdocker/alpine-nginx-client:3.8.0 lms-setup-alpine  
+               -v ${HOME}/.config/docker/alpine-nginx-client-3.10.0:/root \
+               --name=alpine-nginx-client-3.10.0 \
+           ewsdocker/alpine-nginx-client:3.10.0 lms-setup-alpine  
 
 ____  
 
@@ -62,7 +62,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/alpine-nginx-client-3.8.0 or<br>
+   <td>~/.config/docker/alpine-nginx-client-3.10.0 or<br>
        ~/.config/docker/alpine-nginx-client-latest
   </tr>
  </tbody>
@@ -86,7 +86,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-client:3.8.0 ewsdocker/alpine-nginx-client:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/alpine-nginx-client:3.10.0 ewsdocker/alpine-nginx-client:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -122,12 +122,12 @@ The following _docker run_ command creates and starts a client container. It is 
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                --mount source=nginx-html,target=/usr/share/nginx/html \
-               --name=alpine-nginx-client-3.8.0 \
-           ewsdocker/alpine-nginx-client:3.8.0  
+               --name=alpine-nginx-client-3.10.0 \
+           ewsdocker/alpine-nginx-client:3.10.0  
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-3.8.0  
+    ~/.local/bin/alpine-nginx-3.10.0  
 
 ____  
 
@@ -143,13 +143,13 @@ The following _docker run_ command creates and starts a client container. It is 
                -v ${HOME}/source:/source \
                -v ${HOME}/workspace:/workspace \
                -v ${HOME}/.local/shared/alpine-nginx-html:/usr/share/nginx/html \
-               --name=alpine-nginx-3.8.0-v \
-           ewsdocker/alpine-nginx:3.8.0-v  
+               --name=alpine-nginx-3.10.0-v \
+           ewsdocker/alpine-nginx:3.10.0-v  
 
 
 To create and run the container, the following should work from the command-line:
 
-    ~/.local/bin/alpine-nginx-3.8.0-v  
+    ~/.local/bin/alpine-nginx-3.10.0-v  
 
 ____  
   
@@ -157,11 +157,11 @@ ____
 
 The interactive shell may be exited by entering **exit** at the _bash_ prompt, or running the following command from the docker host running the container  
 
-    docker stop alpine-nginx-client-3.8.0   
+    docker stop alpine-nginx-client-3.10.0   
 
 or  
 
-    docker stop alpine-nginx-client-3.8.0-v  
+    docker stop alpine-nginx-client-3.10.0-v  
 
 The following messages will be output:  
 

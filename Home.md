@@ -1,4 +1,4 @@
-### ewsdocker/alpine-nginx-client:3.8.0
+### ewsdocker/alpine-nginx-client:3.10.0
 
 **ewsdocker/alpine-nginx-client** is a simple **Alpine Linux**-based **Docker** image designed as a console interface to maintain the data and configuration files used by **ewsdocker/alpine-nginx**.  
   
@@ -34,16 +34,22 @@ ____
   <tbody>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
-      <th>edge</th>
-      <th>3.8.1</th>
-      <th>3.8.0</th>
-      <th>1.15.2</th>
+      <th>latest</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>1.15.6</th>
     </tr>
     <tr>
-      <th>latest</th>
-      <th>3.8.0</th>
-      <th>3.8.0</th>
-      <th>1.15.2</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>3.10.0</th>
+      <th>1.15.6</th>
+    </tr>
+    <tr>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>3.8.1</th>
+      <th>1.15.6</th>
     </tr>
     <tr>
       <th>3.8.0</th>
